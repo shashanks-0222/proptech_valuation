@@ -1,0 +1,283 @@
+{
+  "benchmarks": [
+    {
+      "rmse": 247348.2,
+      "mae": 185331.91,
+      "r2": 0.7277,
+      "model": "Scikit-Learn Exact KNN (Raw 119-D)",
+      "feature_dim": 119,
+      "fit_time_sec": 0.03,
+      "single_query_latency_ms": 9.169,
+      "single_query_p95_ms": 12.656,
+      "batch_latency_ms_per_query": 0.192,
+      "evaluated_queries": 9525
+    },
+    {
+      "rmse": 99121.62,
+      "mae": 59391.46,
+      "r2": 0.9563,
+      "model": "Scikit-Learn Exact KNN (16-D Embeddings)",
+      "feature_dim": 16,
+      "fit_time_sec": 0.003,
+      "single_query_latency_ms": 7.113,
+      "single_query_p95_ms": 19.754,
+      "batch_latency_ms_per_query": 0.096,
+      "evaluated_queries": 9525
+    },
+    {
+      "rmse": 114115.85,
+      "mae": 65784.7,
+      "r2": 0.9433,
+      "model": "PySpark BucketedRandomProjectionLSH (16-D Embeddings)",
+      "feature_dim": 16,
+      "fit_time_sec": 1.766,
+      "single_query_latency_ms": 241.422,
+      "single_query_p95_ms": 347.004,
+      "batch_latency_ms_per_query": 7.66,
+      "evaluated_queries": 1500,
+      "lsh_recall_coverage": 1.0
+    },
+    {
+      "rmse": 99118.1,
+      "mae": 59388.58,
+      "r2": 0.9563,
+      "model": "FAISS IndexIVFFlat (16-D Embeddings)",
+      "feature_dim": 16,
+      "fit_time_sec": 0.211,
+      "single_query_latency_ms": 0.09,
+      "single_query_p95_ms": 0.134,
+      "batch_latency_ms_per_query": 0.011,
+      "evaluated_queries": 9525
+    }
+  ],
+  "comparable_property_searches": [
+    {
+      "query_property": {
+        "property_id": "PROP_000008",
+        "city": "Raleigh",
+        "neighborhood": "Cary Preston",
+        "property_type": "Single-Family",
+        "sqft": 2018.0,
+        "bedrooms": 2,
+        "bathrooms": 1.5,
+        "actual_sale_price": 940409.32,
+        "lsh_predicted_price": 999174.43,
+        "pct_error": 6.25
+      },
+      "top_5_comparables": [
+        {
+          "rank": 1,
+          "property_id": "PROP_020939",
+          "city": "Raleigh",
+          "neighborhood": "Cary Preston",
+          "property_type": "Single-Family",
+          "sqft": 2095.0,
+          "bedrooms": 3,
+          "bathrooms": 3.0,
+          "sale_price": 964388.34,
+          "embedding_l2_distance": 0.2415
+        },
+        {
+          "rank": 2,
+          "property_id": "PROP_012883",
+          "city": "Raleigh",
+          "neighborhood": "Cary Preston",
+          "property_type": "Single-Family",
+          "sqft": 2073.0,
+          "bedrooms": 3,
+          "bathrooms": 3.0,
+          "sale_price": 1027723.78,
+          "embedding_l2_distance": 0.2653
+        },
+        {
+          "rank": 3,
+          "property_id": "PROP_018305",
+          "city": "Raleigh",
+          "neighborhood": "Cary Preston",
+          "property_type": "Single-Family",
+          "sqft": 2070.0,
+          "bedrooms": 3,
+          "bathrooms": 3.0,
+          "sale_price": 1033013.7,
+          "embedding_l2_distance": 0.2903
+        },
+        {
+          "rank": 4,
+          "property_id": "PROP_015612",
+          "city": "Raleigh",
+          "neighborhood": "Cary Preston",
+          "property_type": "Single-Family",
+          "sqft": 1882.0,
+          "bedrooms": 4,
+          "bathrooms": 2.5,
+          "sale_price": 1026304.65,
+          "embedding_l2_distance": 0.3268
+        },
+        {
+          "rank": 5,
+          "property_id": "PROP_030209",
+          "city": "Raleigh",
+          "neighborhood": "Cary Preston",
+          "property_type": "Single-Family",
+          "sqft": 1777.0,
+          "bedrooms": 4,
+          "bathrooms": 3.0,
+          "sale_price": 934000.89,
+          "embedding_l2_distance": 0.3994
+        }
+      ]
+    },
+    {
+      "query_property": {
+        "property_id": "PROP_000021",
+        "city": "Denver",
+        "neighborhood": "Highlands",
+        "property_type": "Condo",
+        "sqft": 876.0,
+        "bedrooms": 2,
+        "bathrooms": 1.5,
+        "actual_sale_price": 549324.06,
+        "lsh_predicted_price": 544223.4,
+        "pct_error": 0.93
+      },
+      "top_5_comparables": [
+        {
+          "rank": 1,
+          "property_id": "PROP_048583",
+          "city": "Denver",
+          "neighborhood": "Highlands",
+          "property_type": "Condo",
+          "sqft": 1021.0,
+          "bedrooms": 2,
+          "bathrooms": 2.0,
+          "sale_price": 503244.3,
+          "embedding_l2_distance": 0.2972
+        },
+        {
+          "rank": 2,
+          "property_id": "PROP_048685",
+          "city": "Denver",
+          "neighborhood": "Highlands",
+          "property_type": "Condo",
+          "sqft": 1077.0,
+          "bedrooms": 2,
+          "bathrooms": 1.5,
+          "sale_price": 613969.32,
+          "embedding_l2_distance": 0.3591
+        },
+        {
+          "rank": 3,
+          "property_id": "PROP_018113",
+          "city": "Denver",
+          "neighborhood": "Highlands",
+          "property_type": "Condo",
+          "sqft": 866.0,
+          "bedrooms": 2,
+          "bathrooms": 2.0,
+          "sale_price": 501743.21,
+          "embedding_l2_distance": 0.3944
+        },
+        {
+          "rank": 4,
+          "property_id": "PROP_046187",
+          "city": "Denver",
+          "neighborhood": "Highlands",
+          "property_type": "Condo",
+          "sqft": 872.0,
+          "bedrooms": 2,
+          "bathrooms": 2.0,
+          "sale_price": 557433.84,
+          "embedding_l2_distance": 0.4495
+        },
+        {
+          "rank": 5,
+          "property_id": "PROP_000897",
+          "city": "Denver",
+          "neighborhood": "Highlands",
+          "property_type": "Condo",
+          "sqft": 1048.0,
+          "bedrooms": 2,
+          "bathrooms": 2.0,
+          "sale_price": 554928.66,
+          "embedding_l2_distance": 0.4869
+        }
+      ]
+    },
+    {
+      "query_property": {
+        "property_id": "PROP_000004",
+        "city": "Denver",
+        "neighborhood": "Cherry Creek",
+        "property_type": "Townhouse",
+        "sqft": 550.0,
+        "bedrooms": 2,
+        "bathrooms": 3.0,
+        "actual_sale_price": 488955.48,
+        "lsh_predicted_price": 518357.01,
+        "pct_error": 6.01
+      },
+      "top_5_comparables": [
+        {
+          "rank": 1,
+          "property_id": "PROP_012662",
+          "city": "Denver",
+          "neighborhood": "Cherry Creek",
+          "property_type": "Single-Family",
+          "sqft": 550.0,
+          "bedrooms": 2,
+          "bathrooms": 1.5,
+          "sale_price": 450344.71,
+          "embedding_l2_distance": 1.0769
+        },
+        {
+          "rank": 2,
+          "property_id": "PROP_028130",
+          "city": "Denver",
+          "neighborhood": "Cherry Creek",
+          "property_type": "Condo",
+          "sqft": 629.0,
+          "bedrooms": 1,
+          "bathrooms": 1.0,
+          "sale_price": 474257.87,
+          "embedding_l2_distance": 1.1215
+        },
+        {
+          "rank": 3,
+          "property_id": "PROP_013909",
+          "city": "Denver",
+          "neighborhood": "Cherry Creek",
+          "property_type": "Condo",
+          "sqft": 632.0,
+          "bedrooms": 1,
+          "bathrooms": 1.0,
+          "sale_price": 498638.75,
+          "embedding_l2_distance": 1.1312
+        },
+        {
+          "rank": 4,
+          "property_id": "PROP_009530",
+          "city": "Denver",
+          "neighborhood": "Cherry Creek",
+          "property_type": "Condo",
+          "sqft": 871.0,
+          "bedrooms": 2,
+          "bathrooms": 2.0,
+          "sale_price": 590828.8,
+          "embedding_l2_distance": 1.1376
+        },
+        {
+          "rank": 5,
+          "property_id": "PROP_005629",
+          "city": "Denver",
+          "neighborhood": "Cherry Creek",
+          "property_type": "Townhouse",
+          "sqft": 915.0,
+          "bedrooms": 2,
+          "bathrooms": 1.0,
+          "sale_price": 582686.26,
+          "embedding_l2_distance": 1.1445
+        }
+      ]
+    }
+  ]
+}

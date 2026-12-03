@@ -1,0 +1,17 @@
+# Virtual environment & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated datasets & local Spark warehouse files (rebuilt via run_pipeline.py)
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

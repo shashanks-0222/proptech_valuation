@@ -1,0 +1,10 @@
+{
+  "input_dim": 119,
+  "embedding_dim": 16,
+  "compression_ratio": 7.44,
+  "epochs": 30,
+  "train_time_sec": 85.02,
+  "final_train_mse": 0.16631,
+  "final_val_mse": 0.146558,
+  "test_reconstruction_r2": 0.8461
+}

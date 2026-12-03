@@ -1,0 +1,9 @@
+{
+  "ddl_mode": "spark_sql_parquet_warehouse",
+  "table_counts": {
+    "Dim_Property": 50000,
+    "Dim_Location": 40,
+    "Dim_Date": 1826,
+    "Fact_Property_Transactions": 50000
+  }
+}

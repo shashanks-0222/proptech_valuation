@@ -1,0 +1,18 @@
+{
+  "rows_before_iqr": 50000,
+  "rows_after_iqr": 47570,
+  "outliers_removed": 2430,
+  "q1": 627169.44,
+  "q3": 1335624.98,
+  "iqr": 708455.54,
+  "lower_bound": 0.0,
+  "upper_bound": 2398308.29,
+  "ppsf_lower_bound": 109.84,
+  "ppsf_upper_bound": 931.04,
+  "null_sqft_repaired": 1028,
+  "null_condition_repaired": 974,
+  "train_rows": 38045,
+  "test_rows": 9525,
+  "raw_feature_dim": 119,
+  "etl_time_sec": 50.38
+}
